@@ -819,7 +819,7 @@ A curated list of insanely awesome libraries, packages and resources for Quants 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
 
-- [StockTipsArena](https://stocktipsarena.com) - `Data` `MCP` - Indian equity (NSE) analyst-recommendation tracker, SEBI registry directory, and stock screener auditing 27,000+ public calls against exchange OHLCV candles, with permanent free web access to stock consensus, sector hubs, screeners, and CC BY 4.0 benchmark datasets without payment information. [GitHub](https://github.com/StockTipsArena/india-analyst-accuracy-benchmark)
+- [StockTipsArena](https://stocktipsarena.com) - `Data` `MCP` - Collects published stock calls on NSE-listed (India) companies, extracted automatically with possible errors; call levels and each published screen's first five names are free to view without signing up, while call results, full screen results and the screen builder need a paid plan. [GitHub](https://github.com/StockTipsArena/india-analyst-accuracy-benchmark)
 
 ## Historical & Archived Projects
 
