@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [SLDX](https://api.sldx.com.br/homepage/) - Brazilian market data API (B3 stock and FII quotes, fundamentals, FX, Selic/IPCA) with a permanent free plan of 300 credits per month and no credit card, plus four tickers accessible without an account; dividends and investment funds require a paid plan. [GitHub](https://github.com/sldx-api-brasil/sldx-api-examples)
 
 ## Historical & Archived Projects
 
