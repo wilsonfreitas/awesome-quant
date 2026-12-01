@@ -826,7 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
-- [dino.markets](https://dino.markets/) - `REST` `MCP` - Sports odds API with prices from sportsbooks and from Kalshi and Polymarket as JSON in one shape, for line comparison and arbitrage research; the free plan gives 1,000 credits a month without payment details. [GitHub](https://github.com/michaelmustopo/dino-markets-mcp)
+- [dino.markets](https://dino.markets/) - `REST` `MCP` - Sports odds API with prices from sportsbooks and from Kalshi and Polymarket as JSON in one shape, for line comparison and arbitrage research; the free plan gives 1,000 credits a month without payment details. [GitHub](https://github.com/dino-markets/dino-markets-mcp)
 
 ## Historical & Archived Projects
 
