@@ -355,6 +355,7 @@ for use cases, tradeoffs, and validation questions.
 
 ## Portfolio Optimization & Risk Analysis
 
+- [riskengine](https://github.com/ahmedpdf445-stack/riskengine) - `Python` - Portfolio market-risk library: VaR and Expected Shortfall by seven methods plus EVT, Euler risk contributions, factor risk, stress and reverse stress tests, limit monitoring, and VaR/ES backtesting (Kupiec, Christoffersen, Basel zones).
 - [portfolio-risk-lab](https://github.com/garroshub/portfolio-risk-lab) - `Python` - Uncertainty-aware portfolio optimization: compare covariance estimates, test allocations across risk scenarios, and see the cost of tighter constraints.
 - [Multi-Axis Robust Portfolio Optimization](https://github.com/Viraj-Nigwekar/multi-axis-robust-portfolio-optimization) - `Python` - Portfolio optimization framework combining covariance shrinkage, bootstrap aggregation, and parametric scenario modeling, with reproducible notebooks and an accompanying SSRN paper.
 - [AutoHypothesis](https://github.com/arteemg/AutoHypothesis) - `Python` - An agentic framework that mimics the real quant trading pipeline to find alpha: economic hypothesis, in-sample iteration, and out-of-sample validation.
