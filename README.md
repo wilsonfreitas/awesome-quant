@@ -845,6 +845,7 @@ for use cases, tradeoffs, and validation questions.
 - [qtpylib](https://github.com/ranaroussi/qtpylib) - `Python` `Historical` - Archived trading framework retained for studying shared market-data capture and multiple-strategy execution using ZeroMQ.
 
 ## Related Lists
+- [Awesome EGX](https://github.com/Hussain-2050/awesome-egx) - A curated list of free resources for following the Egyptian Exchange (EGX), with a free price script.
 
 - [awesome-sec-filings](https://github.com/vibeyclaw/awesome-sec-filings) - A curated list of tools, data sources, libraries, and resources for working with SEC filings (13F, 10-K, 10-Q, 8-K).
 - [CONVEXFI](https://github.com/convexfi) - Official GitHub organization for the convex research group at the Hong Kong University of Science and Technology (HKUST).
