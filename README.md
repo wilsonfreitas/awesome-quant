@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [Stavice Private Credit & SEC Intelligence](https://stavice.com/research/bdc-private-credit/) - `Data` `REST` `Python` - Q3 2026 US BDC private credit cross-lender fair-value mark dispersion (560 strictly same-date 2026-09-30 pairs >=100 bps, 172 >=500 bps across 40 BDCs / 18,804 loans) and SEC-985 FASB DISE / IFRS 18, debt maturity wall, and SOX 404 material weakness data; includes a free 25-row accession-linked CSV sample, 24 public borrower pages, and a permanent free RapidAPI tier (50 requests/month, no credit card), with paid API plans ($29-$199/mo) and full workbook licenses ($249-$1,999). [GitHub](https://github.com/rounakjain2604/us-bdc-private-credit-q3-2026-sample)
 
 ## Historical & Archived Projects
 
