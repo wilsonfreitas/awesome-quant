@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [AstraEye Labs](https://astraeyelabs.io) - AI research reports on U.S. stocks, ETFs and crypto, each figure computed in code from licensed market data with its method and data sources; the published report library is free without an account, and the free plan includes 500 one-time Astra Credits at sign-up (up to 1,000 after verifying a recovery email and a phone), Earnings Radar on one stock, and reading reports in AI assistants through a remote MCP server. [GitHub](https://github.com/alexeykovalyov/astraeye-labs-mcp)
 
 ## Historical & Archived Projects
 
