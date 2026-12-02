@@ -84,6 +84,7 @@ for use cases, tradeoffs, and validation questions.
 - [pypme](https://github.com/ymyke/pypme) - `Python` - PME (Public Market Equivalent) calculation.
 - [AbsBox](https://github.com/yellowbean/AbsBox) - `Python` - A Python based library to model cashflow for structured product like Asset-backed securities (ABS) and Mortgage-backed securities (MBS).
 - [mortgagemath](https://github.com/murraystokely/mortgagemath) - `Python` - Cent-accurate mortgage amortization schedules with Decimal arithmetic and published-source validation across six countries.
+- [rentroll-noi-calc](https://github.com/hanzili/rentroll-noi-calc) - `Python` - Zero-dependency CLI for multifamily and commercial real estate rent roll underwriting: Occupancy, GPR, Loss-to-Lease, EGI, NOI, Cap Rate, Debt Service, 1.25x DSCR lender sizing, and 90-day lease rollover risk.
 - [Intrinsic-Value-Calculator](https://github.com/akashaero/Intrinsic-Value-Calculator) - `Python` - A Python tool for quick calculations of a stock's fair value using Discounted Cash Flow analysis.
 - [Kelly-Criterion](https://github.com/deltaray-io/kelly-criterion) - `Python` - Kelly Criterion implemented in Python to size portfolios based on J. L. Kelly Jr's formula.
 - [rateslib](https://github.com/attack68/rateslib) - `Python` - A fixed income library for pricing bonds and bond futures, and derivatives such as IRS, cross-currency and FX swaps.
