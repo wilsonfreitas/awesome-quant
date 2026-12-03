@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [TradingCalendars](https://tradingcalendars.com) - `Python` - Holiday, business-day and settlement-date API for 61 stock exchanges, 50 currencies, 29 payment systems and 68 financial centres, with a permanent free tier of 10 API calls per day without payment information and an MCP server that answers without a key for recent years. [GitHub](https://github.com/jdesaunay/tradingcalendars-python)
 
 ## Historical & Archived Projects
 
