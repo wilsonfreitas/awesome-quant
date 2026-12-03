@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [Litmus Trade](https://litmustrade.live) - Backtest verdicts, win rates and after-cost results for 1,600+ trading strategies taught on YouTube, plus a web trading desk whose economic calendar shows each release's typical first-15-minute move in gold, EUR/USD, Nasdaq 100 and Bitcoin since 2020; free without signup, while exact rules, custom tests and signals are paid.
 
 ## Historical & Archived Projects
 
