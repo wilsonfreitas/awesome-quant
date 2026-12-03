@@ -458,6 +458,7 @@ A curated list of insanely awesome libraries, packages and resources for Quants 
 
 ## Market Data & Data Sources
 
+- [Signal Lab Catalog](https://github.com/quantumdatatechnologies/signal-lab-catalog) - `Python` `Data` `MCP` - Daily-updated, awesome-style catalog of free finance and research data sources with licence, sign-up and reachability notes, as JSON, CSV and a keyless MCP server.
 - [prop-firm-rules](https://github.com/kburrus64-max/prop-firm-rules) - `Python` `JavaScript` `Data` - Sourced, dated dataset of prop-trading-firm daily-loss and max-drawdown rules (static and trailing, lock levels, reset times) for 9 firms and 13 programs, with a zero-dependency JS/Python drawdown calculator.
 - [Dividend Data Toolkit](https://github.com/holaclea/dividend-data-toolkit) - `Python` `Data` - Dated SCHD payment and holdings snapshots with source URLs, data dictionaries, and Python tools for split-aware dividend windows and ETF company-exposure checks. [Website](https://dividendsteps.com/)
 - [Market Brief](https://github.com/beepboop2025/market-brief) - `Python` `JavaScript` - Source-linked money-market, capital-market, and liquidity briefs with local snapshot comparisons and explicit missing-data states.
@@ -818,7 +819,6 @@ A curated list of insanely awesome libraries, packages and resources for Quants 
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
-- [Signal Lab](https://signal-lab-jet.vercel.app/) - Catalog of free and free-tier financial, macro, weather, news and OSINT data sources with access requirements, published limits, license notes and last-verified dates, as JSON, CSV or a keyless read-only MCP server, without an account or payment information.
 
 ## Historical & Archived Projects
 
