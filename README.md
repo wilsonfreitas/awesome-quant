@@ -336,6 +336,7 @@ for use cases, tradeoffs, and validation questions.
 - [StockSharp](https://github.com/StockSharp/StockSharp) - `CSharp` - Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).
 - [TDAmeritrade.DotNetCore](https://github.com/NVentimiglia/TDAmeritrade.DotNetCore) - `CSharp` - Free, open-source .NET Client for the TD Ameritrade Trading Platform. Helps developers integrate TD Ameritrade API into custom trading solutions.
 - [Barter](https://github.com/barter-rs/barter-rs) - `Rust` - Open-source Rust framework for building event-driven live-trading & backtesting systems.
+- [Bijective](https://github.com/BijectiveLabs/bijective) - `Rust` `Python` `MCP` - Self-hosted, multi-asset algorithmic trading platform with a Rust core by Bijective Labs.
 - [LFEST](https://github.com/MathisWellmann/lfest-rs) - `Rust` - Simulated perpetual futures exchange to trade your strategy against.
 - [LR-AutoInvest](https://github.com/LLR6/LR-AutoInvest) - `Python` `CLI` - Offline daily-bar paper accounts with idempotent CSV updates, price-history revision checks, configurable trading costs, and explainable rebalance plans.
 - [matching-engine](https://rekurt.github.io/matching-engine/) - `Rust` - Single-node spot order matching with price-time priority, fixed-point prices and quantities, and optional write-ahead-log recovery. [GitHub](https://github.com/rekurt/matching-engine)
