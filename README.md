@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [Fera Terra](https://feraterra.app) - `Python` `MCP` - Local C++23 L3 FIFO order-book backtester and execution simulator for Polymarket and Hyperliquid strategies, with a permanent free hobby tier supporting one live shadow market, offline trace replay, and public fee/slippage calculators without an account or credit card. [GitHub](https://github.com/FeraTerra/polymarket-paper-trading)
 
 ## Historical & Archived Projects
 
