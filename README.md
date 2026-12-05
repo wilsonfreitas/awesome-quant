@@ -406,6 +406,10 @@ for use cases, tradeoffs, and validation questions.
 
 ## Factor Analysis
 
+- [Axiocairn](https://axiocairn.com/) - `JavaScript` `MCP` - Deterministic US equity & ETF tail-risk engine and keyless remote MCP V2 server (7 tools) computing
+crash-day Downside β⁻, empirical ES₉₉, shrunk crisis covariance Euler MRC, 13F crowding, and Newey-West HAC alpha verification.
+[GitHub](https://github.com/cplj/axiocairn-mcp)
+
 - [DUEL](https://github.com/duelstocks/duel-algorithm) - `Python` `SEC EDGAR` - Open-source algorithm that scores two US-listed companies against each other on 8 fundamentals computed directly from SEC EDGAR XBRL data (10-K/10-Q); live comparison tool at duelstocks.com.
 - [factor-qc](https://github.com/holdout-labs/factor-qc) - `Python` - Fail-closed quality gate for backtests and factor evidence: DSR/PBO/haircut/MinTRL plus a probability-calibration companion gate.
 - [lookahead-free](https://github.com/holdout-labs/lookahead-free) - `Python` - Verifiable look-ahead freedom for the value-independent fragment of data pipelines, with a heuristic companion scanner for research code.
