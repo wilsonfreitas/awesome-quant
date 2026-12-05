@@ -656,6 +656,8 @@ for use cases, tradeoffs, and validation questions.
 - [AlphaLattice](https://github.com/xinglin-li/alphalattice) - `Python` `Claude Code` `Codex` - Local research workbench that a coding agent drives from one sentence: dated US large-cap research positions bounded by each date's information cutoff, SEC-filing evidence review, and an investment committee that changes no numbers.
 - [SmartMoney-Cub](https://github.com/myc0576/SmartMoney-Cub) - `Python` `LLM` - Local-first, agent-agnostic trading journal and review harness that freezes point-in-time run envelopes and evidence packs, replays them deterministically, and evaluates rule candidates against a frozen 240-case finance benchmark, with no order or broker access.
 
+- [autoquant-research](https://github.com/Heihaierr/autoquant-research) - `Python` `Agent-Skills` - Quantitative strategy research skills for AI agents, with a runnable reference implementation for walk-forward evaluation, rebalance-offset and transaction-cost stress tests, and paper-trading reconciliation.
+
 ## Cross-Language Frameworks
 
 - [RunMat](https://runmat.com/) - `Rust` - Runtime for MATLAB-syntax array math with automatic CPU/GPU execution and fused kernels for quantitative simulations. [GitHub](https://github.com/runmat-org/runmat)
