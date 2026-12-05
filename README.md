@@ -404,11 +404,9 @@ for use cases, tradeoffs, and validation questions.
 - [rebalance](https://github.com/cjroth/rebalance) - `JavaScript` - Interactive portfolio rebalancing tool that imports brokerage CSV data, sets target allocations, and generates trade instructions.
 - [position-sizing-data](https://github.com/tk25719/position-sizing-data) - `Data` - Reference data and worked arithmetic for position sizing across forex, stocks and crypto futures: contract specifications (pip size, contract size, minimum step) for 131 instruments, pip value and 20-pip loss by lot size, losing-streak equity decay and drawdown-recovery tables, plus the risk-to-units formulas with two worked examples.
 
-## Factor Analysis
+- [Axiocairn](https://axiocairn.com/) - `JavaScript` `MCP` - Deterministic US equity & ETF tail-risk engine and keyless remote MCP V2 server (7 tools) computing crash-day Downside β⁻, empirical ES₉₉, shrunk crisis covariance Euler MRC, 13F crowding, and Newey-West HAC alpha verification. [GitHub](https://github.com/cplj/axiocairn-mcp)
 
-- [Axiocairn](https://axiocairn.com/) - `JavaScript` `MCP` - Deterministic US equity & ETF tail-risk engine and keyless remote MCP V2 server (7 tools) computing
-crash-day Downside β⁻, empirical ES₉₉, shrunk crisis covariance Euler MRC, 13F crowding, and Newey-West HAC alpha verification.
-[GitHub](https://github.com/cplj/axiocairn-mcp)
+## Factor Analysis
 
 - [DUEL](https://github.com/duelstocks/duel-algorithm) - `Python` `SEC EDGAR` - Open-source algorithm that scores two US-listed companies against each other on 8 fundamentals computed directly from SEC EDGAR XBRL data (10-K/10-Q); live comparison tool at duelstocks.com.
 - [factor-qc](https://github.com/holdout-labs/factor-qc) - `Python` - Fail-closed quality gate for backtests and factor evidence: DSR/PBO/haircut/MinTRL plus a probability-calibration companion gate.
