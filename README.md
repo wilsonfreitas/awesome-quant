@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [POPS4 Filing Boards](https://www.pops4.com/boards) - `Data` `MCP` - Free US SEC filing data: 8-K events by item and company cards built from 10-K and 10-Q filings, as JSON, CSV and a keyless MCP server, updated each business day under CC BY 4.0 without signup. Zenodo DOI: 10.5281/zenodo.23672509. [GitHub](https://github.com/HuangGoodmanAgency/filing-boards)
 
 ## Historical & Archived Projects
 
