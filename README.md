@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [Charts](https://chartsgg.com/mcp-server) - `MCP` - Hosted read-only MCP server for crypto derivatives research: candles, open interest, funding, long/short and volume delta on Binance, Bybit, OKX and Hyperliquid, plus liquidations across 10 exchanges, with a permanent free tier of 100 units per day without payment information.
 
 ## Historical & Archived Projects
 
