@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [GlobalVisions Agent Data](https://globalvisions.it/agent-data/) - `Python` `REST` `MCP` - Normalized SEC EDGAR filings, Polymarket probability spreads, DeFiLlama yields and hacks, ECB FX rates, and regulatory feeds via REST and MCP, with a permanent free preview returning up to three records per call without signup, an API key, or payment details. [GitHub](https://github.com/lrnzsp/globalvisions-agent-data-mcp)
 
 ## Historical & Archived Projects
 
