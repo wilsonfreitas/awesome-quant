@@ -615,6 +615,7 @@ for use cases, tradeoffs, and validation questions.
 - [sifma-holidays](https://github.com/moshejs/sifma-holidays) - `TypeScript` - US bond-market (SIFMA) holidays, early closes, and T+1 settlement-date math; zero dependencies.
 - [us-equity-market-calendar](https://github.com/moshejs/us-equity-market-calendar) - `TypeScript` - NYSE/NASDAQ trading calendar: holidays, 1pm early closes, trading-day navigation, and DST-aware is-market-open; zero dependencies.
 - [fx-value-date](https://github.com/moshejs/fx-value-date) - `TypeScript` - FX spot/forward value-date calculation across two currency holiday calendars, with the USD-lag and end-of-month rules; zero dependencies.
+- [fiscalclock](https://fiscalclock.karthik.nz) - `Rust` `Python` `TypeScript` - Fiscal calendar engine: fiscal years, quarters, periods and weeks (4-4-5, 52/53-week, fixed-date and transition years) from a JSON definition, checked against cited company filings. [GitHub](https://github.com/Karthik-beta/fiscalclock)
 
 ## Visualization
 
