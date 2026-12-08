@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [Kalshi Eye](https://kalshieye.com) - `Data` `REST` `MCP` - Recorded prediction-market order books (every change), trades and settlements for Kalshi, Polymarket and Limitless, plus Coinbase and Kraken books and CF Benchmarks and Chainlink prices, as daily Parquet files, an API and an MCP server, with a permanent free account, without payment information, that includes one sample day of Kalshi BTC 15-minute markets in every dataset, 5 GB of downloads a month and 100 API requests a day. [GitHub](https://github.com/KalshiEye/kalshieye-python)
 
 ## Historical & Archived Projects
 
