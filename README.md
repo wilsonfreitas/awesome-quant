@@ -587,6 +587,7 @@ for use cases, tradeoffs, and validation questions.
 - [The Stall](https://github.com/thebrierfox/the-stall) - `JavaScript` `MCP` - Self-hostable data and analytics service with equity technical indicators, multi-chain portfolio valuation, market-data adapters, and MCP interfaces.
 - [smv-eeff](https://github.com/AtlasLedger/smv-eeff) - `Python` `Parquet` `Data` - Normalized financial statements of 682 Peruvian companies supervised by the SMV, 2000-2026, with comparable concepts and standard ratios, validated against the regulator's own index.
 - [ninjatrader-to-parquet](https://github.com/tbraman-dev/ninjatrader-to-parquet) - `Python` - NinjaTrader 8 .ncd tick and minute history files to Parquet without NinjaTrader running; row-exact against NinjaTrader's own export, incremental re-runs.
+- [tradinglookup](https://pypi.org/project/tradinglookup/) - `Python` `JavaScript` `TypeScript` `REST` `MCP` - Zero-API-key Python and JavaScript/TypeScript SDKs for TradingLookup CC BY 4.0 open financial datasets (market hours, macro release schedules, retail CFD loss rates, Indian stockbroker charges, crypto exchange access, and prop firm rule logs). [Website](https://tradinglookup.com/for-ai-agents/)
 
 
 ## Prediction Markets
@@ -615,6 +616,7 @@ for use cases, tradeoffs, and validation questions.
 - [sifma-holidays](https://github.com/moshejs/sifma-holidays) - `TypeScript` - US bond-market (SIFMA) holidays, early closes, and T+1 settlement-date math; zero dependencies.
 - [us-equity-market-calendar](https://github.com/moshejs/us-equity-market-calendar) - `TypeScript` - NYSE/NASDAQ trading calendar: holidays, 1pm early closes, trading-day navigation, and DST-aware is-market-open; zero dependencies.
 - [fx-value-date](https://github.com/moshejs/fx-value-date) - `TypeScript` - FX spot/forward value-date calculation across two currency holiday calendars, with the USD-lag and end-of-month rules; zero dependencies.
+- [open-market-calendar](https://pypi.org/project/open-market-calendar/) - `Python` `JavaScript` `TypeScript` - Stock exchange trading hours, holidays, and early closes (NYSE, Nasdaq, LSE, NSE, BSE, PSX, NGX, Tadawul) from official exchange calendars, with offline-first status checks and no API key. [Website](https://tradinglookup.com/market-hours/)
 
 ## Visualization
 
