@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [Meaterm](https://meaterm.com) - Browser-based market-research terminal with charts, macro dashboards, CFTC Commitments of Traders positioning and SEC-filing fundamentals, with a permanent free plan that needs no payment details (charts with 3 of 25 indicators at a time, COT net positions for 6 markets, macro dashboards) and a Pro plan at EUR 9.99 a month. [Data sources](https://meaterm.com/data-sources)
 
 ## Historical & Archived Projects
 
