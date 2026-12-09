@@ -319,6 +319,7 @@ for use cases, tradeoffs, and validation questions.
 - [Planar.jl](https://github.com/BubbleParticles/Planar.jl) - `Julia` - Trading framework built around CCXT with Zarr-backed OHLCV persistence, contiguity-checked data feeds, isolated-margin position management, and a loop-based backtester sharing strategy code across simulation, paper, and live modes.
 - [Strategems.jl](https://github.com/JTAmos/Strategems.jl) - `Julia` - Quantitative systematic trading strategy development and backtesting.
 - [ccxt](https://github.com/ccxt/ccxt) - `JavaScript` `Python` `PHP` - A JavaScript / Python / PHP cryptocurrency trading API with support for more than 100 bitcoin/altcoin exchanges.
+- [bytx](https://github.com/byttrade-org/bytx) - `Python` - Typed async trading SDK built on ccxt for spot and perpetual futures on Binance, Bybit, OKX, Bitget, KuCoin, BingX and Hyperliquid: orders sized in the base coin, client_id deduplication after timeouts, self-healing WebSocket order books, paper trading on the live book, TWAP/iceberg execution and risk-based position sizing.
 - [binance-fix-connector-python](https://github.com/AlexanderMerkel/binance-fix-connector-python) - `Python` - Async Python connector for Binance Spot FIX sessions with Order Entry, Market Data, and Drop Copy support.
 - [Jiji](https://github.com/unageanu/jiji2) - `Ruby` - Open Source Forex algorithmic trading framework using OANDA REST API.
 - [Tai](https://github.com/fremantle-industries/tai) - `Elixir/Erlang` - Open Source composable, real time, market data and trade execution toolkit.
