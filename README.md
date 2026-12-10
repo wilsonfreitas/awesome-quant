@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [tickstream](https://tick-stream.xyz) - Licensed CME futures and OPRA options market data API with ticks, L2/L3 order book, options chains with Greeks and computed dealer gamma (GEX). The free tier gives 15-minute-delayed data for all 60+ futures markets with a 7-day tick backfill and requires no payment information; one-day-delayed GEX levels are public without signup. Pricing and limits: https://tick-stream.xyz/pricing. [GitHub](https://github.com/Alx90s/tickstream-python)
 
 ## Historical & Archived Projects
 
