@@ -610,6 +610,8 @@ for use cases, tradeoffs, and validation questions.
 - [exchange_calendars](https://github.com/gerrymanoim/exchange_calendars) - `Python` - Stock Exchange Trading Calendars.
 - [bizdays](https://github.com/wilsonfreitas/python-bizdays) - `Python` - Business days calculations and utilities.
 - [pandas_market_calendars](https://github.com/rsheftel/pandas_market_calendars) - `Python` - Exchange calendars to use with pandas for trading applications.
+- [aion-indian-market-calendar](https://github.com/AION-Analytics-India/aion-indian-market-calendar) - `Python` - Offline Indian market calendar for NSE and BSE cash and equity derivatives, NSE currency derivatives and MCX non-agricultural commodity hours, with settlement holidays, intraday phases, weekend Muhurat sessions and holiday-adjusted index expiry days.
+- [aion-lithuanian-market-calendar](https://github.com/AION-Analytics-India/aion-lithuanian-market-calendar) - `Python` - Lithuanian business days and statutory holidays, TARGET euro settlement days, and local-time continuous-session templates for 19 European venues including Nasdaq Vilnius, Riga and Tallinn.
 - [timeDate](https://cran.r-project.org/web/packages/timeDate/index.html) - `R` - Chronological and Calendar Objects.
 - [bizdays](https://github.com/wilsonfreitas/R-bizdays) - `R` - Business days calculations and utilities.
 - [sifma-holidays](https://github.com/moshejs/sifma-holidays) - `TypeScript` - US bond-market (SIFMA) holidays, early closes, and T+1 settlement-date math; zero dependencies.
