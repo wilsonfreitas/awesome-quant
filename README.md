@@ -522,6 +522,7 @@ for use cases, tradeoffs, and validation questions.
 - [estat-mcp](https://github.com/ajtgjmdjp/estat-mcp) - `Python` - Access Japanese government statistics (e-Stat) covering population, GDP, CPI, labor, and trade data with MCP integration and Polars export.
 - [tdnet-disclosure-mcp](https://github.com/ajtgjmdjp/tdnet-disclosure-mcp) - `Python` - Access Japanese timely disclosures (TDNet) via MCP. Retrieve earnings, dividends, forecasts, buybacks, and other filings for 4,000+ listed companies. No API key required.
 - [bigtech-ai-stakes](https://github.com/YichengYang-Ethan/bigtech-ai-stakes) - `Python` - Open dataset of U.S. public-company equity stakes in Anthropic and OpenAI from primary 10-K / 10-Q / 8-K filings, court records, and press releases. Each row tagged with a confidence flag (V verified, P probable, S speculative).
+- [nse-fno-ban-history](https://github.com/tietiy/nse-fno-ban-history) - `CSV` `Python` - Daily NSE (India) F&O ban list and ban episodes from 2018 to 2026, rebuilt from NSE's public ban-list files, with session calendar and build scripts.
 - [cn_stock_src](https://github.com/jealous/cn_stock_src) - `Python` - Utility for retrieving basic China stock data from different sources.
 - [coinpulse](https://github.com/soutone/coinpulse-python) - `Python` - Python SDK for cryptocurrency portfolio tracking with real-time prices, P/L calculations, and price alerts. Free tier available.
 - [bronto-python](https://pypi.org/project/bronto-python/) - `Python` - Bronto API Integration for Python.
@@ -615,6 +616,8 @@ for use cases, tradeoffs, and validation questions.
 - [sifma-holidays](https://github.com/moshejs/sifma-holidays) - `TypeScript` - US bond-market (SIFMA) holidays, early closes, and T+1 settlement-date math; zero dependencies.
 - [us-equity-market-calendar](https://github.com/moshejs/us-equity-market-calendar) - `TypeScript` - NYSE/NASDAQ trading calendar: holidays, 1pm early closes, trading-day navigation, and DST-aware is-market-open; zero dependencies.
 - [fx-value-date](https://github.com/moshejs/fx-value-date) - `TypeScript` - FX spot/forward value-date calculation across two currency holiday calendars, with the USD-lag and end-of-month rules; zero dependencies.
+- [nse-market-holidays](https://github.com/tietiy/nse-market-holidays) - `CSV` `ICS` `Python` - NSE (India) trading holidays 2016-2026, each linked to its NSE circular, with Diwali Muhurat session times and a subscribable iCalendar feed.
+- [nse-fno-expiry-calendar](https://github.com/tietiy/nse-fno-expiry-calendar) - `CSV` `ICS` `Python` - Every NSE (India) F&O expiry date since 2016 for index and stock derivatives, extracted from NSE bhavcopy expiry fields, plus upcoming expiries marked as listed or computed.
 
 ## Visualization
 
