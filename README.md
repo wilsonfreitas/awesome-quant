@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [CryptoMarkets](https://cryptomarkets.cc/developers) - Crypto exchange listing, delisting and delisting-warning announcements read from the official pages of Binance, OKX, Bybit, Upbit, Coinbase and other exchanges as a free JSON API and MCP server, without signup or an API key; the keyless feed covers the last 30 days and is rebuilt at most every 30 minutes. [GitHub](https://github.com/cryptomarkets-cc/crypto-listings-api)
 
 ## Historical & Archived Projects
 
