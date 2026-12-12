@@ -109,6 +109,7 @@ for use cases, tradeoffs, and validation questions.
 - [YieldCurve](https://cran.r-project.org/web/packages/YieldCurve/index.html) - `R` - Modelling and estimation of the yield curve.
 - [SmithWilsonYieldCurve](https://cran.r-project.org/web/packages/SmithWilsonYieldCurve/index.html) - `R` - Constructs a yield curve by the Smith-Wilson method from a table of LIBOR and SWAP rates.
 - [ycinterextra](https://cran.r-project.org/web/packages/ycinterextra/index.html) - `R` - Yield curve or zero-coupon prices interpolation and extrapolation.
+- [yieldcurves](https://cran.r-project.org/package=yieldcurves) - `R` - Nelson-Siegel and Svensson yield curve fitting, analysis and decomposition. [GitHub](https://github.com/charlescoverdale/yieldcurves)
 - [AmericanCallOpt](https://cran.r-project.org/web/packages/AmericanCallOpt/index.html) - `R` - This package includes pricing function for selected American call options with underlying assets that generate payouts.
 - [VarSwapPrice](https://cran.r-project.org/web/packages/VarSwapPrice/index.html) - `R` - Pricing a variance swap on an equity index.
 - [RND](https://cran.r-project.org/web/packages/RND/index.html) - `R` - Risk Neutral Density Extraction Package.
@@ -573,6 +574,9 @@ for use cases, tradeoffs, and validation questions.
 - [GetTDData](https://github.com/msperlin/GetTDData) - `R` - Downloads and aggregates data for Brazilian government issued bonds directly from the website of Tesouro Direto.
 - [td](https://github.com/eddelbuettel/td) - `R` - Interfaces the 'twelvedata' API for stocks and (digital and standard) currencies.
 - [rbcb](https://github.com/wilsonfreitas/rbcb) - `R` - R interface to Brazilian Central Bank web services.
+- [fred](https://cran.r-project.org/package=fred) - `R` - Client for the FRED and ALFRED APIs of the Federal Reserve Bank of St. Louis, including real-time vintages. [GitHub](https://github.com/charlescoverdale/fred)
+- [boe](https://cran.r-project.org/package=boe) - `R` - Bank of England statistics, including Bank Rate, SONIA, gilt yields and exchange rates. [GitHub](https://github.com/charlescoverdale/boe)
+- [readecb](https://cran.r-project.org/package=readecb) - `R` - European Central Bank Data Portal client covering policy rates, EURIBOR, ESTR and euro area yield curves. [GitHub](https://github.com/charlescoverdale/readecb)
 - [rb3](https://github.com/ropensci/rb3) - `R` - A bunch of downloaders and parsers for data delivered from B3.
 - [simfinapi](https://github.com/matthiasgomolka/simfinapi) - `R` - Makes 'SimFin' data (<https://www.simfin.com/>) easily accessible in R.
 - [tidyfinance](https://github.com/tidy-finance/r-tidyfinance) - `R` - Tidy Finance helper functions to download financial data and process the raw data into a structured Format (tidy data), including.
