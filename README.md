@@ -847,4 +847,5 @@ for use cases, tradeoffs, and validation questions.
 ## Related Lists
 
 - [awesome-sec-filings](https://github.com/vibeyclaw/awesome-sec-filings) - A curated list of tools, data sources, libraries, and resources for working with SEC filings (13F, 10-K, 10-Q, 8-K).
+- [ai-trading-desk](https://github.com/blsssdsavip/ai-trading-desk) - Curated, link-checked list of open-source trading bots, AI trading agents, prediction-market tools, MCP servers and coding-agent skills, with licenses, activity dates and risk checklists.
 - [CONVEXFI](https://github.com/convexfi) - Official GitHub organization for the convex research group at the Hong Kong University of Science and Technology (HKUST).
