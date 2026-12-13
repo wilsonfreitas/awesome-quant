@@ -56,6 +56,7 @@ for use cases, tradeoffs, and validation questions.
 - [TSFrames.jl](https://github.com/xKDR/TSFrames.jl) - `Julia` - Handle timeseries data on top of the powerful and mature DataFrames.jl.
 - [TimeArrays.jl](https://github.com/bhftbootcamp/TimeArrays.jl) - `Julia` - Time series handling for Julia.
 - [jacobian](https://github.com/morluto/jacobian) - `Python` `MCP` - Exact computation and conjecture testing across polynomial maps, linear algebra, and graph algorithms for agent-driven mathematical research.
+- [snpdenspy](https://pypi.org/project/snpdenspy/) - `Python` - Semi-nonparametric probability density estimation using Hermite polynomial expansions, with analytical CDF and moments, and chi-square-based acceptance-rejection sampling for distribution modelling and Monte Carlo risk simulations. [GitHub](https://github.com/acruzgarcia/snpdenspy)
 
 ## Financial Instruments & Pricing
 
