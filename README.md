@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [CaibaoCT](https://caibaoct.com) - `Python` `REST` `MCP` - China A-share statutory financial-statement forensics, peer-calibrated TTM cashflow diagnostics, pre-earnings SHA-256 risk seals, and cyclical commodity futures spread data across 5,500+ SSE/SZSE/BSE equities, with permanent anonymous free access without signup (5 stocks per batch call; 10 stocks per call with a free stateless key) and a zero-dependency Python negative-filter package.
 
 ## Historical & Archived Projects
 
