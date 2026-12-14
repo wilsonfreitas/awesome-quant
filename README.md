@@ -499,6 +499,7 @@ for use cases, tradeoffs, and validation questions.
 - [yql-finance](https://github.com/slawek87/yql-finance) - `Python` - yql-finance is simple and fast. API returns stock closing prices for current period of time and current stock ticker (i.e. APPL, GOOGL).
 - [jugaad-data](https://github.com/jugaad-py/jugaad-data) - `Python` - Download historical and live stock data from NSE (National Stock Exchange of India), BSE, and RBI.
 - [nsetools](https://github.com/vsjha18/nsetools) - `Python` - Python library for extracting real-time data from National Stock Exchange (India).
+- [dhan-gateway](https://github.com/n1ftyn1k/dhan-gateway) - `Python` `REST` - Self-hosted gateway for the DhanHQ API serving cached, rate-limited NSE/BSE index option chains with Greeks, expiries and OHLC, with daily TOTP token renewal.
 - [wallstreet](https://github.com/mcdallas/wallstreet) - `Python` - Real time stock and option data.
 - [stock_extractor](https://github.com/ZachLiuGIS/stock_extractor) - `Python` - General Purpose Stock Extractors from Online Resources.
 - [Stockex](https://github.com/cttn/Stockex) - `Python` - Python wrapper for Yahoo! Finance API.
