@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [Webin Prediction Market & Perp Funding Radar](https://webinstudio-plugins.github.io/webin-studio-products/arbitrage.html) - `REST` `MCP` - Live cross-venue Polymarket, Kalshi v2, and Manifold arbitrage spreads and Hyperliquid/OKX perpetual funding rates via a browser radar and keyless preview endpoints with no signup or payment information required; uncapped REST and MCP queries are available on paid tiers ($19/mo API key or $0.003–$0.005/call). [GitHub](https://github.com/webinstudio-plugins/webin-mcp-starter-kits)
 
 ## Historical & Archived Projects
 
