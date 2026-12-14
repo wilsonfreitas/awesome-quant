@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [CryptoRill](https://cryptorill.com) - `REST` `WebSocket` - Crypto market data API with REST and WebSocket price and historical-data endpoints, plus framework-agnostic UI components; permanent free tier for individuals, non-profits, and companies under $1M annual revenue, with no account, API key, or payment information, CORS enabled for all origins, and a server concurrency limit of 15,000 in-flight requests. [GitHub](https://github.com/cryptorill/web-components)
 
 ## Historical & Archived Projects
 
