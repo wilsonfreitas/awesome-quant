@@ -280,6 +280,7 @@ for use cases, tradeoffs, and validation questions.
 - [pysystemtrade](https://github.com/pst-group/pysystemtrade) - `Python` - pysystemtrade is the open source version of Robert Carver's backtesting and trading engine that implements systems according to the framework outlined in his book "Systematic Trading", which is further developed on his blog.
 - [pytrendseries](https://github.com/rafa-rod/pytrendseries) - `Python` - Detect trend in time series, drawdown, drawdown within a constant look-back window , maximum drawdown, time underwater.
 - [PyLOB](https://github.com/DrAshBooth/PyLOB) - `Python` - Fully functioning fast Limit Order Book written in Python.
+- [mbo-order-book](https://github.com/ticksstart/mbo-order-book) - `Python` - Rebuilds a CME futures limit order book (NQ, ES) from market-by-order (MBO / L3) events, with a runnable example on 5 minutes of real NQ data.
 - [PyBroker](https://github.com/edtechre/pybroker) - `Python` - Algorithmic Trading with Machine Learning.
 - [OctoBot Script](https://github.com/Drakkar-Software/OctoBot-Script) - `Python` - A quant framework to create cryptocurrencies strategies - from backtesting to optimization to livetrading.
 - [Optra](https://github.com/DuFanYin/optra) - `C++` `Python` - Options trading system: one event-driven engine for backtesting and live trading on Interactive Brokers, with pricing, volatility and risk research tools.
