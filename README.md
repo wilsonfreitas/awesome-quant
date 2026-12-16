@@ -587,6 +587,7 @@ for use cases, tradeoffs, and validation questions.
 - [The Stall](https://github.com/thebrierfox/the-stall) - `JavaScript` `MCP` - Self-hostable data and analytics service with equity technical indicators, multi-chain portfolio valuation, market-data adapters, and MCP interfaces.
 - [smv-eeff](https://github.com/AtlasLedger/smv-eeff) - `Python` `Parquet` `Data` - Normalized financial statements of 682 Peruvian companies supervised by the SMV, 2000-2026, with comparable concepts and standard ratios, validated against the regulator's own index.
 - [ninjatrader-to-parquet](https://github.com/tbraman-dev/ninjatrader-to-parquet) - `Python` - NinjaTrader 8 .ncd tick and minute history files to Parquet without NinjaTrader running; row-exact against NinjaTrader's own export, incremental re-runs.
+- [Finance Research Data Dictionary](https://finance-data-dictionary.pages.dev) - `Data` `Catalog` `Python` `R` - Bilingual (English/Chinese) catalogue of 252 free academic finance datasets (factor libraries, journal replication packages, official statistics), with variables, coverage and identifier notes for each entry, plus Python and R download scripts for 21 of them. [GitHub](https://github.com/randomforcast/finance-data-dictionary)
 
 
 ## Prediction Markets
