@@ -631,7 +631,7 @@ for use cases, tradeoffs, and validation questions.
 - [MyLinedChart](https://mylinedchart.com) - `Desktop` - Technical-analysis charting app for Interactive Brokers (IBKR) that exports drawings, notes, indicators and OHLCV as JSON/XLSX/CSV, and exposes chart context to AI agents over MCP.
 - [OpenKline](https://rekurt.github.io/openkline/) - `TypeScript` - Canvas-based OHLCV charting engine with technical indicators, drawing tools, and streaming-data support. [GitHub](https://github.com/rekurt/openkline)
 - [TradeCanvas](https://github.com/bonguynvan/tradecanvas) - `TypeScript` - Financial charting library for the web, drawn with Canvas 2D or WebGL: 18 chart types, 111 indicators, drawing tools, live exchange feeds, orders on the chart, replay and backtesting.
-
+* [atlas-risk-cockpit](https://github.com/cezzv0816-max/atlas-risk-cockpit) - Self-hosted multi-asset quantitative trading & risk intelligence UI (Crypto, US Equities, Gold & Oil) with 4h EMA200 regime filter, Donchian rails, and stdlib-only Freqtrade/Binance bridges.
 ## Excel & Spreadsheet Integration
 
 - [Bilig](https://github.com/proompteng/bilig) - `TypeScript` - Formula WorkPaper and XLSX recalculation runtime for Node.js services and agent tools.
