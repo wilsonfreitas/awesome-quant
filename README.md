@@ -147,6 +147,7 @@ for use cases, tradeoffs, and validation questions.
 - [RustQuant](https://github.com/avhz/RustQuant) - `Rust` - Quantitative finance library written in Rust.
 - [stochastic-rs](https://stochastic.rust-dd.com) - `Rust` `Python` - Quantitative finance library with 130+ stochastic processes, option pricing and calibration, volatility surfaces and copulas, SIMD/GPU accelerated with Python bindings. [GitHub](https://github.com/rust-dd/stochastic-rs)
 - [QoX](https://github.com/bboutelje/qox-python-samples) - `Python` - Finite difference pricing library written in Rust.
+* [perp-math](https://github.com/aizou26/perp-math) - Zero-dependency Python & TypeScript library for crypto perpetual futures liquidation, 4-leg funding arbitrage, options max pain, and leveraged ETF volatility decay (with live calculators.
 
 ## Technical Indicators
 
