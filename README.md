@@ -589,6 +589,7 @@ for use cases, tradeoffs, and validation questions.
 - [ninjatrader-to-parquet](https://github.com/tbraman-dev/ninjatrader-to-parquet) - `Python` - NinjaTrader 8 .ncd tick and minute history files to Parquet without NinjaTrader running; row-exact against NinjaTrader's own export, incremental re-runs.
 
 
+- [sec-form4-insider-buying-radar](https://github.com/Tomsabay/sec-form4-insider-buying-radar) - `Python` `Data` - Zero-dependency SEC EDGAR Form 4 parser that extracts open-market Code `P` executive & 10%-owner purchases directly from official XML filings with accession deduplication and USD notional ranking. [Live Web Preview](https://stylefuse.top/insiders/)
 ## Prediction Markets
 
 - [pmxt](https://github.com/pmxt-dev/pmxt) - `Python` `JavaScript` - The CCXT for prediction markets. A unified API for trading on Polymarket, Kalshi, and more.
