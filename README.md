@@ -431,6 +431,7 @@ for use cases, tradeoffs, and validation questions.
 - [CoWorker Fin-Agent](https://github.com/ZiwayZhao/agent-coworker) - `Python` - LLM-powered A-share stock analysis via P2P agent collaboration. Technical analysis (MA60, volume-price patterns, golden eye), deep research reports using proprietary methodology, and market state summaries. Analysis logic stays private via Skill-as-API protocol.
 - [StockKit](https://stockkit.net/) - `TypeScript` - Free AI-powered stock research reports for US, China & HK using Claude Opus and multi-model AI with 20+ technical indicators. [GitHub](https://github.com/kentmswood-ui/stockkit)
 - [AlphaAI](https://alphai.io/developers) - `Python` - Pre-analyzed financial news via REST API and MCP for AI agents: per-ticker impact and sentiment, a category, and a 1-10 relevance score on every story, plus structured SEC Form 4 insider data. Free tier, no card. [GitHub](https://github.com/makeev/alphai-mcp)
+- [AI Layoffs](https://ailayoffs.org/data) - `Python` `REST` `MCP` - Primary-source US WARN Act layoff and facility closure filings across 43 states and DC (7,100+ stock-ticker-keyed notices since 2019, 9,574+ all-employer notices since 2025) plus the CC BY 4.0 AI Layoffs Register, delivered via keyless JSON/CSV/MCP endpoints, OpenAPI 3.1, and a self-serve CSV & API Data Pass. [GitHub](https://github.com/founden-bot/n8n-nodes-ailayoffs)
 
 ## Time Series Analysis
 
