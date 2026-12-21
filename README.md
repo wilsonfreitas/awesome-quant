@@ -394,6 +394,7 @@ for use cases, tradeoffs, and validation questions.
 - [portfolio](https://github.com/dgerlanc/portfolio) - `R` - Analysing equity portfolios.
 - [sparseIndexTracking](https://github.com/dppalomar/sparseIndexTracking) - `R` - Portfolio design to track an index.
 - [stochastly-calculators](https://github.com/Stochastly/stochastly-calculators) - `TypeScript` - Tested implementations of the probabilistic and deflated Sharpe ratios, minimum track record length, probability of backtest overfitting (CSCV) and a seeded prop-firm challenge simulator, each folder giving the formula and its source paper.
+- [perp-liquidation](https://www.truehold.xyz/calculators/liquidation-price) - `TypeScript` - Liquidation prices for perpetual futures under isolated and cross margin, with Hyperliquid margin tiers and Lighter thresholds, checked against live positions. [GitHub](https://github.com/trueholdxyz/perp-liquidation)
 - [riskParityPortfolio](https://github.com/dppalomar/riskParityPortfolio) - `R` - Blazingly fast design of risk parity portfolios.
 - [PortfolioAnalytics](https://github.com/braverock/PortfolioAnalytics) - `R` - Portfolio Analysis, Including Numerical Methods for Optimizationof Portfolios.
 - [PerformanceAnalytics](https://github.com/braverock/PerformanceAnalytics) - `R` - Econometric tools for performance and risk analysis.
