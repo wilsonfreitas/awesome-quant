@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [ETFIQ](https://etfiq.com) - `Python` `MCP` `Data` - Free, dated data on US-listed ETFs (holdings, fees, fund flows, returns against each fund's own benchmark) as open JSON and CSV files and a keyless MCP server, with no signup or payment information and a limit of 60 calls a minute per caller on the server. [GitHub](https://github.com/etfiq/etfiq-connectors)
 
 ## Historical & Archived Projects
 
