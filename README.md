@@ -397,6 +397,8 @@ for use cases, tradeoffs, and validation questions.
 - [riskParityPortfolio](https://github.com/dppalomar/riskParityPortfolio) - `R` - Blazingly fast design of risk parity portfolios.
 - [PortfolioAnalytics](https://github.com/braverock/PortfolioAnalytics) - `R` - Portfolio Analysis, Including Numerical Methods for Optimizationof Portfolios.
 - [PerformanceAnalytics](https://github.com/braverock/PerformanceAnalytics) - `R` - Econometric tools for performance and risk analysis.
+- [esback](https://github.com/BayerSe/esback) - `R` - Expected Shortfall backtests: Bayer-Dimitriadis ESR regression backtests, the McNeil-Frey exceedance-residual test and the Nolde-Ziegel conditional calibration test.
+- [esreg](https://github.com/BayerSe/esreg) - `R` - Joint quantile (VaR) and Expected Shortfall regression by minimising strictly consistent joint loss functions (Dimitriadis-Bayer).
 - [OnlinePortfolioAnalytics.jl](https://github.com/femtotrader/OnlinePortfolioAnalytics.jl) - `Julia` - A Julia quantitative portfolio analytics (risk / performance) via online algorithms.
 - [RiskPerf.jl](https://github.com/rbeeli/RiskPerf.jl) - `Julia` - Quantitative risk and performance analysis package for financial time series powered by the Julia language.
 - [portfolio-allocation](https://github.com/lequant40/portfolio_allocation_js) - `JavaScript` - PortfolioAllocation is a JavaScript library designed to help constructing financial portfolios made of several assets: bonds, commodities, cryptocurrencies, currencies, exchange traded funds (ETFs), mutual funds, stocks...
