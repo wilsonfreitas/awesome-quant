@@ -499,6 +499,7 @@ for use cases, tradeoffs, and validation questions.
 - [yql-finance](https://github.com/slawek87/yql-finance) - `Python` - yql-finance is simple and fast. API returns stock closing prices for current period of time and current stock ticker (i.e. APPL, GOOGL).
 - [jugaad-data](https://github.com/jugaad-py/jugaad-data) - `Python` - Download historical and live stock data from NSE (National Stock Exchange of India), BSE, and RBI.
 - [nsetools](https://github.com/vsjha18/nsetools) - `Python` - Python library for extracting real-time data from National Stock Exchange (India).
+- [mfnav.in](https://mfnav.in/api-docs) - `Python` `REST` - Free API and client for Indian mutual fund NAV history as published by AMFI, from April 2006: lookup by scheme code or ISIN, full history for a scheme, every scheme's NAV on a given date, and computed risk metrics with SEBI sub-category averages. No API key or registration. [GitHub](https://github.com/ukkit/mfnav.in)
 - [wallstreet](https://github.com/mcdallas/wallstreet) - `Python` - Real time stock and option data.
 - [stock_extractor](https://github.com/ZachLiuGIS/stock_extractor) - `Python` - General Purpose Stock Extractors from Online Resources.
 - [Stockex](https://github.com/cttn/Stockex) - `Python` - Python wrapper for Yahoo! Finance API.
