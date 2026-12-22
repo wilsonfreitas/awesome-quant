@@ -461,6 +461,7 @@ for use cases, tradeoffs, and validation questions.
 - [TimeSeries.jl](https://github.com/JuliaStats/TimeSeries.jl) - `Julia` - Time series toolkit for Julia.
 - [TimeFrames.jl](https://github.com/femtotrader/TimeFrames.jl) - `Julia` - A Julia library that defines TimeFrame (essentially for resampling TimeSeries).
 - [PineForge](https://github.com/pineforge-4pass/pineforge-engine) - `C++` - Deterministic offline PineScript v6 → C++ backtest runtime, validated trade-for-trade against TradingView (245/246 strict, 0 engine bugs). Runs locally via Docker and is drivable by AI agents through a bundled MCP server.
+- [ohlcv-transformer](https://github.com/Ultron09/ohlcv-transformer) - `Python` - Multi-scale RevIN Conformer and constant-memory Parquet streaming pipeline for multi-horizon 1-minute OHLCV forecasting, flat-bar base-rate calibration, and non-overlapping state-turnover evaluation.
 
 ## Market Data & Data Sources
 
