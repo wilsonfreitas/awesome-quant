@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [PNL](https://pnl.social/) - `REST` `MCP` - Trader-level positioning data for Hyperliquid perps and Solana memecoins: open positions, long and short dollars per market, and profit over 24 hours, 7 days and 30 days of named accounts, with a permanent free tier of 500 calls per day without payment information. [GitHub](https://github.com/0motionguy/pnl-trader-kit)
 
 ## Historical & Archived Projects
 
