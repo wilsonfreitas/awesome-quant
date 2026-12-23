@@ -634,6 +634,7 @@ for use cases, tradeoffs, and validation questions.
 
 ## Excel & Spreadsheet Integration
 
+- [free-wheel-strategy-google-sheet](https://github.com/uhbuhb/free-wheel-strategy-google-sheet) - `Google Sheets` - MIT-licensed wheel strategy tracker template that draws each option row's price history in the cell with one `=IMAGE()` formula. [Website](https://deepinthe.money/wheel-tracker)
 - [Bilig](https://github.com/proompteng/bilig) - `TypeScript` - Formula WorkPaper and XLSX recalculation runtime for Node.js services and agent tools.
 - [xlwings](https://www.xlwings.org/) - `Python` - Make Excel fly with Python. [GitHub](https://github.com/xlwings/xlwings)
 - [openpyxl](https://openpyxl.readthedocs.io/en/latest/) - `Python` - Read/Write Excel 2007 xlsx/xlsm files.
