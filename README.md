@@ -231,6 +231,7 @@ for use cases, tradeoffs, and validation questions.
 - [qis](https://github.com/ArturSepp/QuantInvestStrats) - `Python` - Performance analytics, portfolio backtesting, risk analysis, and factsheet reporting.
 - [backtrader](https://github.com/mementum/backtrader) - `Python` - Python Backtesting library for trading strategies.
 - [backtrader (cloudQuant fork)](https://github.com/cloudQuant/backtrader) - `Python` - Actively maintained, high-performance backtesting and live trading framework with AI-assisted strategy tooling (MCP server, skills, agent, web platform). Fork of backtrader.
+- [Tradewind](https://github.com/paperswithbacktest/tradewind) - `Python` - Event-driven backtesting engine that runs strategies written for the backtrader API, reimplemented under the Apache 2.0 licence with numpy and pandas as its only required dependencies.
 - [TrendFollowingSystems](https://github.com/ArturSepp/TrendFollowingSystems) - `Python` - Closed-form expected returns, Sharpe ratios, and skewness of trend-following systems, with complete implementations and multi-decade futures backtests.
 - [backtest-bias](https://github.com/Finance-broski/backtest-bias) - `Python` - Checks whether backtest price data is survivor-only: dead-name detection, measured bias benchmarks, CI integrity gates.
 - [Backtest Integrity Guard](https://github.com/suguobin2021/backtest-integrity-guard) - `Python` - Dependency-free CLI that audits OHLCV integrity, signal-to-execution causality, same-bar exit ambiguity, and frozen-input SHA256 manifests before backtest results are trusted.
