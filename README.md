@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [Dexploit](https://dexploit.dev/) - `MCP` `TypeScript` - Solana DEX data API and MCP server for per-pool OHLCV candles, swaps and token data, with a free tier of 10,000 requests a month and 14 days of history without a card, and documented history gaps. [GitHub](https://github.com/DexploitV1/Dexploit-MCP)
 
 ## Historical & Archived Projects
 
