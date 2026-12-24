@@ -162,6 +162,7 @@ for use cases, tradeoffs, and validation questions.
 - [ta](https://github.com/bukosabino/ta) - `Python` - Technical Analysis Library using Pandas (Python).
 - [bta-lib](https://github.com/mementum/bta-lib) - `Python` - Technical Analysis library in pandas for backtesting algotrading and quantitative analysis.
 - [yfinance-ta-patterns](https://github.com/eminsk/yfinance-ta-patterns) - `Python` - Candlestick and chart pattern recognition library for Yahoo Finance OHLCV market data.
+- [adaptive-macd-adx-mtf](https://github.com/kentsmallt/adaptive-macd-adx-mtf) - `Python` - Zero-dependency regime-adaptive MACD (Kaufman Efficiency Ratio) + ADX trend-gate indicator and 7-timeframe (2H/4H/8H/12H/D/3D/W) Binance OHLCV scanner.
 - [TTR](https://github.com/joshuaulrich/TTR) - `R` - Technical Trading Rules.
 - [TALib.jl](https://github.com/femtotrader/TALib.jl) - `Julia` - A Julia wrapper for TA-Lib.
 - [Indicators.jl](https://github.com/JTAmos/Indicators.jl) - `Julia` - Financial market technical analysis & indicators on top of Temporal.
