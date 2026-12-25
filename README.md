@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [Labweave Company Research](https://labweave.co/companies) - `Data` `MCP` - Scientific publication output tied to 3,550 listed companies across 20 research themes since 2005 and US federal lab instrument purchases by listed maker, with free CC BY 4.0 CSV datasets (Zenodo DOI 10.5281/zenodo.25618438) and a read-only MCP server without signup or an API key. [GitHub](https://github.com/founden-bot/company-research-exposure)
 
 ## Historical & Archived Projects
 
