@@ -59,6 +59,7 @@ for use cases, tradeoffs, and validation questions.
 
 ## Financial Instruments & Pricing
 
+- [gexkit](https://github.com/gvdb-dev/gexkit) - `Python` `Options` - Options gamma exposure from any options chain: gamma walls, gamma flip and pin zones, plus trade side classification and vectorised Black-Scholes with discrete dividends.
 - [PyQL](https://github.com/enthought/pyql) - `Python` - QuantLib's Python port.
 - [vollib](https://github.com/vollib/vollib) - `Python` - vollib is a python library for calculating option prices, implied volatility and greeks.
 - [py_vollib](https://github.com/vollib/py_vollib) - `Python` - vollib Python implementation.
