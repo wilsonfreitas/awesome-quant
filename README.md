@@ -460,7 +460,7 @@ for use cases, tradeoffs, and validation questions.
 - [garchmodels](https://github.com/AlbertoAlmuinha/garchmodels) - `R` - A parsnip backend for GARCH models.
 - [TimeSeries.jl](https://github.com/JuliaStats/TimeSeries.jl) - `Julia` - Time series toolkit for Julia.
 - [TimeFrames.jl](https://github.com/femtotrader/TimeFrames.jl) - `Julia` - A Julia library that defines TimeFrame (essentially for resampling TimeSeries).
-- [PineForge](https://github.com/pineforge-4pass/pineforge-engine) - `C++` - Deterministic offline PineScript v6 → C++ backtest runtime, validated trade-for-trade against TradingView (245/246 strict, 0 engine bugs). Runs locally via Docker and is drivable by AI agents through a bundled MCP server.
+- [PineForge](https://github.com/pineforge-4pass/pineforge-engine) - `C++` - Open-source engine that runs Pine Script v6 strategies as C++ on your own computer and your own price data: deterministic backtests from the command line or, through an MCP server, from an AI agent.
 
 ## Market Data & Data Sources
 
