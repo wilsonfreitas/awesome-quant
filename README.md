@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [QuantSet](https://quantset.dev) - `Python` `TypeScript` `R` `REST/MCP` - Global equity OHLCV (67 countries; US daily back to 1962), point-in-time SEC EDGAR financial statements and verbatim filing search, 4,899 Form N-PORT ETF holdings, and Treasury yield curves, with permanently free browser calculators (ETF overlap, EDGAR search, share dilution), a keyless `mw_demo` sandbox (30 req/min), and 100 free trial credits without a payment card.
 
 ## Historical & Archived Projects
 
