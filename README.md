@@ -655,7 +655,7 @@ for use cases, tradeoffs, and validation questions.
 - [Jupyter Quant](https://github.com/quantbelt/jupyter-quant) - `Python` - A dockerized Jupyter quant research environment with preloaded tools for quant analysis, statsmodels, pymc, arch, py_vollib, zipline-reloaded, PyPortfolioOpt, etc.
 - [AlphaLattice](https://github.com/xinglin-li/alphalattice) - `Python` `Claude Code` `Codex` - Local research workbench that a coding agent drives from one sentence: dated US large-cap research positions bounded by each date's information cutoff, SEC-filing evidence review, and an investment committee that changes no numbers.
 - [SmartMoney-Cub](https://github.com/myc0576/SmartMoney-Cub) - `Python` `LLM` - Local-first, agent-agnostic trading journal and review harness that freezes point-in-time run envelopes and evidence packs, replays them deterministically, and evaluates rule candidates against a frozen 240-case finance benchmark, with no order or broker access.
-- [Moonlit Equity Research Engine](https://github.com/sailingstudio/moonlit-equity-research-engine) - `Python` `MCP` `React` - Local equity research workbench and callable engine for price recovery, historical risk, relative performance, financial health and valuation, with traceable evidence and numerical claim checking.
+- [Moonlit Equity Research Engine](https://github.com/sailingstudio/moonlit-equity-research-engine) - `Python` `MCP` `React` - Research-derived equity analytics for investors and AI agents: chronological price recovery, trainable volatility forecasting, industry-relative evidence, financial health and dated valuation, with reproducible Evidence Passports.
 
 ## Cross-Language Frameworks
 
