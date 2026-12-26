@@ -293,6 +293,7 @@ for use cases, tradeoffs, and validation questions.
 - [NoEdge-Bench](https://github.com/nexusfinancial-dev/noedge-bench) - `Python` - Reproducible negative-result benchmark: no model beats a memoryless synthetic binary-options feed (AUC ≈ 0.50), with permutation-null tests and a look-ahead-leak case study.
 - [YABTE](https://github.com/bsdz/yabte) - `Python` - Yet Another (Python) BackTesting Engine.
 - [Trading Strategy](https://github.com/tradingstrategy-ai/getting-started) - `Python` - TradingStrategy.ai is a market data, backtesting, live trading and investor management framework for decentralised finance.
+- [HistoricalData.net Option Backtesting](https://github.com/HistoricalData-net/option-backtesting) - `Python` - Backtest four SPY option strategies and compare next-session bid/ask and midpoint fills on identical contracts.
 - [Hikyuu](https://github.com/fasiondog/hikyuu) - `Python` `C++` - A base on Python/C++ open source high-performance quant framework for faster analysis and backtesting, contains the complete trading system components for reuse and combination.
 - [rust_bt](https://github.com/jensnesten/rust_bt) - `Python` - A high performance, low-latency backtesting engine for testing quantitative trading strategies on historical and live data in Rust.
 - [Sharpen](https://github.com/bigcan/sharpen) - `Python` - Open-source agentic-AI quant strategy builder that tries to disprove a strategy before it ships, including Crucible, an alpha-miner (Apache-2.0).
