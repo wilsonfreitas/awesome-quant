@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [SafeFIX](https://safefix.biteapps.cc/) - Browser-based FIX log analyzer that decodes messages, explains rejects and measures order latency, with a permanent free tier of 100 log lines per analysis and no account or payment details. [GitHub](https://github.com/ekiedev/fix-iso20022-samples)
 
 ## Historical & Archived Projects
 
