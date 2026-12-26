@@ -604,6 +604,7 @@ for use cases, tradeoffs, and validation questions.
 - [QuantRank500](https://github.com/RusUsf/quantrank500) - `Python` - Open-source public record of stock predictions: commit-reveal before the open, automatic settlement against exchange data, tamper-evident hash-chained ledger. Live at [quantrank500.com](https://quantrank500.com).
 - [outcometick](https://outcometick.com) - `Python` `JavaScript` - Tick-level history for Polymarket and Predict.fun crypto Up/Down markets, including the full-precision Chainlink settlement feeds and each market's strike and settled outcome, with a sandboxed runner that replays a submitted strategy against the same archive. [GitHub](https://github.com/outcometick/outcometick-sdk-ts)
 - [pm-hftbacktest](https://github.com/mileswangs/pm-hftbacktest) - `Rust` `Python` - High-frequency trading and market-making backtesting for Polymarket, written in Rust, with queue position, latency and maker/taker fee models applied to tick-level L2 order book and trade data.
+- [Polymarket & Kalshi Arbitrage MCP](https://github.com/Maffiay/polymarket-kalshi-arbitrage-mcp) - `JavaScript` `MCP` - Fee-adjusted cross-venue arbitrage spread calculator implementing Kalshi's `0.07 * P * (1 - P)` quadratic fee model alongside a hosted Streamable HTTP MCP server for Polymarket and Kalshi odds snapshots, plus n8n alert workflows. [Live Calculator](https://maffiay.github.io/polymarket-kalshi-arbitrage-mcp/)
 
 ## Calendars & Market Hours
 
