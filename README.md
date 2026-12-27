@@ -159,6 +159,7 @@ for use cases, tradeoffs, and validation questions.
 - [streaming_indicators](https://github.com/mr-easy/streaming_indicators) - `Python` - A python library for computing technical analysis indicators on streaming data.
 - [QuantWave](https://github.com/lavs9/quantwave) - `Python` `Rust` `Polars` - Polars-native technical analysis and backtesting with bit-identical batch and streaming parity, plus an agent skill for consistent research-to-live strategy code.
 - [TA-Lib Python](https://github.com/TA-Lib/ta-lib-python) - `Python` - Python wrapper for TA-Lib (<https://ta-lib.org/>).
+- [TA-Lib R](https://cran.r-project.org/package=talib) - `R` - R wrapper for TA-Lib [GitHub](https://github.com/serkor1/ta-lib-R/).
 - [ta](https://github.com/bukosabino/ta) - `Python` - Technical Analysis Library using Pandas (Python).
 - [bta-lib](https://github.com/mementum/bta-lib) - `Python` - Technical Analysis library in pandas for backtesting algotrading and quantitative analysis.
 - [yfinance-ta-patterns](https://github.com/eminsk/yfinance-ta-patterns) - `Python` - Candlestick and chart pattern recognition library for Yahoo Finance OHLCV market data.
