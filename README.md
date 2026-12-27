@@ -464,6 +464,7 @@ for use cases, tradeoffs, and validation questions.
 
 ## Market Data & Data Sources
 
+- [Fizland](https://github.com/fizland-com/fizland-mcp) - `Python` `TypeScript` `MCP` - Zero-dependency Python SDK (`pip install fizland`) and free zero-auth MCP/OpenAPI client for primary US regulatory disclosures: 9,570+ SEC EDGAR Form 13F-HR funds, Form 4 open-market insider trades, US Congress STOCK Act PTRs, and USASpending federal contracts. [Website](https://fizland.com/docs/ai)
 - [prop-firm-rules](https://github.com/kburrus64-max/prop-firm-rules) - `Python` `JavaScript` `Data` - Sourced, dated dataset of prop-trading-firm daily-loss and max-drawdown rules (static and trailing, lock levels, reset times) for 9 firms and 13 programs, with a zero-dependency JS/Python drawdown calculator.
 - [Dividend Data Toolkit](https://github.com/holaclea/dividend-data-toolkit) - `Python` `Data` - Dated SCHD payment and holdings snapshots with source URLs, data dictionaries, and Python tools for split-aware dividend windows and ETF company-exposure checks. [Website](https://dividendsteps.com/)
 - [Market Brief](https://github.com/beepboop2025/market-brief) - `Python` `JavaScript` - Source-linked money-market, capital-market, and liquidity briefs with local snapshot comparisons and explicit missing-data states.
