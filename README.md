@@ -182,6 +182,7 @@ for use cases, tradeoffs, and validation questions.
 
 ## Trading & Backtesting
 
+- [Ticklab](https://github.com/Mine-FNL/ticklab) - `TypeScript` - Backtest and risk-analytics workbench for Uniswap V3 concentrated-liquidity LP strategies: P5/P50/P95 return bands, VaR/CVaR, and a validation harness that replays real pool-days and reports its own error (1.55pp median). Free, no signup.
 - [Kaspar-HFT](https://github.com/vincent212/kaspar-hft) - `C++` `Rust` - Trading system and queue-exact order-book simulator on a C++20 actor framework; the same strategy runs in PCAP replay, paper trading and live, with CME MDP3 and iLink 3 handlers included.
 - [TriDomainMoE](https://primeclub-quant.vercel.app/) - `Python` `PyTorch` `MetaTrader 5` - Institutional multi-domain Mixture of Experts (MoE) trading architecture with Continuous Softmax CAW routing, zero-forgetting ReCAP continual adaptation, and sub-20ms MetaTrader 5 live execution. [GitHub](https://github.com/ElMoorish/TriDomainMoE)
 - [QuantVibe](https://github.com/Ax3lsk3r3/QuantVibe) - `Python` `TypeScript` - Qlib-based trading research platform with Alpha158 and LightGBM models, model-quality checks, SHA-256 signal checksums, a read-only MCP server, and MetaTrader 5 execution integration.
