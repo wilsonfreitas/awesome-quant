@@ -587,6 +587,7 @@ for use cases, tradeoffs, and validation questions.
 - [The Stall](https://github.com/thebrierfox/the-stall) - `JavaScript` `MCP` - Self-hostable data and analytics service with equity technical indicators, multi-chain portfolio valuation, market-data adapters, and MCP interfaces.
 - [smv-eeff](https://github.com/AtlasLedger/smv-eeff) - `Python` `Parquet` `Data` - Normalized financial statements of 682 Peruvian companies supervised by the SMV, 2000-2026, with comparable concepts and standard ratios, validated against the regulator's own index.
 - [ninjatrader-to-parquet](https://github.com/tbraman-dev/ninjatrader-to-parquet) - `Python` - NinjaTrader 8 .ncd tick and minute history files to Parquet without NinjaTrader running; row-exact against NinjaTrader's own export, incremental re-runs.
+- [ZeroTerm](https://www.zeroterm.com) - `TypeScript` `MCP` `Data` - Zero-JS financial data terminal and 24-tool remote Streamable HTTP MCP server serving official SEC EDGAR XBRL fundamentals, Form 8-K catalysts, Form 4 insider clusters, US Treasury yield curves, FRED macro/volatility regimes, ETF holdings, and Black-Scholes/CRR options Greeks (20 free no-auth tools + optional stateless BYOK live equities/options). [GitHub](https://github.com/ticklayer/zeroterm)
 
 
 ## Prediction Markets
