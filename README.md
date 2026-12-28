@@ -407,6 +407,7 @@ for use cases, tradeoffs, and validation questions.
 ## Factor Analysis
 
 - [DUEL](https://github.com/duelstocks/duel-algorithm) - `Python` `SEC EDGAR` - Open-source algorithm that scores two US-listed companies against each other on 8 fundamentals computed directly from SEC EDGAR XBRL data (10-K/10-Q); live comparison tool at duelstocks.com.
+- [edgar-xray](https://github.com/aw3703/edgar-xray) - `Python` `SEC EDGAR` - Zero-dependency Python 3.10+ fundamental valuation, forensic accounting (Beneish/Dechow/Piotroski/Benford), R1 multi-class share and FilingSummary segment parsing, and point-in-time Spearman Rank IC calibration directly from SEC EDGAR filings.
 - [factor-qc](https://github.com/holdout-labs/factor-qc) - `Python` - Fail-closed quality gate for backtests and factor evidence: DSR/PBO/haircut/MinTRL plus a probability-calibration companion gate.
 - [lookahead-free](https://github.com/holdout-labs/lookahead-free) - `Python` - Verifiable look-ahead freedom for the value-independent fragment of data pipelines, with a heuristic companion scanner for research code.
 
