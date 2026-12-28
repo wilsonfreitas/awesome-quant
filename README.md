@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [PredSpread](https://diaphano.us/markets/) - `REST` `MCP` - Live Polymarket and Kalshi cross-venue spread and fee-adjusted arbitrage terminal with open JSON snapshots (60 matched pairs, 40 movers) updated every 5 minutes without signup or payment information; optional $29/mo Pro plan adds historical CSV/JSON archives. [GitHub](https://github.com/Auren1c/diaphano-data-mcp)
 
 ## Historical & Archived Projects
 
