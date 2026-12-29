@@ -655,6 +655,7 @@ for use cases, tradeoffs, and validation questions.
 - [Jupyter Quant](https://github.com/quantbelt/jupyter-quant) - `Python` - A dockerized Jupyter quant research environment with preloaded tools for quant analysis, statsmodels, pymc, arch, py_vollib, zipline-reloaded, PyPortfolioOpt, etc.
 - [AlphaLattice](https://github.com/xinglin-li/alphalattice) - `Python` `Claude Code` `Codex` - Local research workbench that a coding agent drives from one sentence: dated US large-cap research positions bounded by each date's information cutoff, SEC-filing evidence review, and an investment committee that changes no numbers.
 - [SmartMoney-Cub](https://github.com/myc0576/SmartMoney-Cub) - `Python` `LLM` - Local-first, agent-agnostic trading journal and review harness that freezes point-in-time run envelopes and evidence packs, replays them deterministically, and evaluates rule candidates against a frozen 240-case finance benchmark, with no order or broker access.
+- [quant-research-skills](https://github.com/Theatharv31/quant-research-skills) - `Python` `Claude Code` `Agent-Skills` - Claude Code skills with tested standard-library helpers for building bars, labelling events (triple barrier, meta-labeling) and checking backtests for look-ahead, selection bias and costs.
 
 ## Cross-Language Frameworks
 
