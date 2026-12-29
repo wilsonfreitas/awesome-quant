@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [Vitela](https://vitela.ai/en/mcp/) - Annual accounts of more than 25,000 companies in about 120 countries, from official filings and in euros, free over a remote MCP server without signup, an API key or payment information, under one per-minute request limit shared by all users. [GitHub](https://github.com/alfonsoguv/vitela-mcp)
 
 ## Historical & Archived Projects
 
