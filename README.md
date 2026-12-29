@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [EdgeTape](https://edgetape.neuramance.com/) - `REST` `MCP` `Wasm64` - Read-only prediction-market and SEC EDGAR structural arbitrage telemetry covering Kalshi liquidity incentive pools, Polymarket CLOB depth, and Wasm64-verified cash-merger, SPAC trust-floor, odd-lot tender, and baby-bond call filings, with a permanent $0 free keyless tier (top-5 feed preview, 8-tool MCP, and downloadable 0-import Wasm64 risk kernels) plus a 7-day free trial for full feeds.
 
 ## Historical & Archived Projects
 
