@@ -147,7 +147,7 @@ for use cases, tradeoffs, and validation questions.
 - [RustQuant](https://github.com/avhz/RustQuant) - `Rust` - Quantitative finance library written in Rust.
 - [stochastic-rs](https://stochastic.rust-dd.com) - `Rust` `Python` - Quantitative finance library with 130+ stochastic processes, option pricing and calibration, volatility surfaces and copulas, SIMD/GPU accelerated with Python bindings. [GitHub](https://github.com/rust-dd/stochastic-rs)
 - [QoX](https://github.com/bboutelje/qox-python-samples) - `Python` - Finite difference pricing library written in Rust.
-
+- [JayuRyoushi](https://jayuryoushi.pro/trading-data-api) - `Python` - Daily risk appetite and US financial conditions indices as JSON and CSV with history, without signup, under CC BY 4.0."Commercial & Proprietary Services"
 ## Technical Indicators
 
 - [Repaint Check](https://github.com/arnjesix/stratcorealpha-pine-repaint-check) - `Pine` - Records an EMA-cross signal during realtime bars and marks signals absent at the confirmed close.
