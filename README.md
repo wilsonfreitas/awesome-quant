@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [NewScience Biotech Event Data](https://newscience.ac/biotech-event-data) - `REST` `MCP` - Primary-source FDA decisions (PDUFA dates, approvals since 1985, refusal letters), clinical trial readouts, and 82 specialist biotech Form 13F holdings keyed by US ticker and CIK, with a permanent free 12-company CSV/JSON sample, live coverage API, and read-only MCP server without signup or credit card. [GitHub](https://github.com/founden-bot/biotech-event-data)
 
 ## Historical & Archived Projects
 
