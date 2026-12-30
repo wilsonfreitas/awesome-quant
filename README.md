@@ -827,6 +827,7 @@ for use cases, tradeoffs, and validation questions.
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
 - [Tickwire](https://tickwire.io) - `REST` `WebSocket` `MCP` - Hosted MetaTrader 4 and 5 account, market-data and trading API with a permanent free sandbox for five simulated accounts at 10 requests per second per account, without a credit card; live-account automation is paid. [GitHub](https://github.com/Desmath3/metatrader-mcp)
+- [MyPropEdge](https://edge.mypropguard.io) - `MCP` - Prop-firm evaluation plan rules as structured data covering 282 funded-account plans with profit targets, drawdown types, daily-loss bases and payout terms, with keyless public plan-comparison and challenge-evaluation tools plus free browser calculators, without an account or payment information; extended simulation runs are paid.
 
 ## Historical & Archived Projects
 
