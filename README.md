@@ -788,6 +788,7 @@ for use cases, tradeoffs, and validation questions.
 - [KeepRule](https://keeprule.com/en) - Investment decision frameworks with a permanently free library of investor principles and scenarios covering valuation, position sizing and risk discipline.
 - [Agent Toolbelt](https://www.agenttoolbelt.live) - Stock-research and portfolio-review API with 250 free calls per month without payment information. [GitHub](https://github.com/marras0914/agent-toolbelt)
 - [ML-Quant](https://www.ml-quant.com/) - Top Quant resources like ArXiv (sanity), SSRN, RePec, Journals, Podcasts, Videos, and Blogs.
+- - [MarketAPI](https://marketapi.app) - `Python` `JavaScript` - Live and historical forex, gold, index and stock prices as JSON (OHLC candles, ticks, WebSocket streaming), with open-source clients on GitHub (marketapiapp/marketapi-sdk) and a free tier.
 - [RealMarketAPI](https://realmarketapi.com/en-US) - Market-data service with a free REST tier of 5,000 requests per month for six symbols and M1, M5, and H1 timeframes, without a credit card.
 - [Sharpe](https://www.sharpe.ai/) - Cryptocurrency research terminal with free access without signup and a personal API tier allowing 10,000 requests per month and 30 requests per minute.
 - [Webb Database](https://webb-database.com/) - Aggregates public financial data from HKEX, the SFC, the Hong Law Society, UK Companies House and other sources, has searchable datasets on listed companies, many in machine-readable formats.
