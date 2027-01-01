@@ -677,6 +677,7 @@ for use cases, tradeoffs, and validation questions.
   - [ta-lib](https://github.com/TA-Lib/ta-lib)
 - [godzilla.dev](https://godzilla.dev) - `C++` `Python` - Open-source framework for crypto quant trading, funding rate arbitrage and ultra-low-latency market making. [GitHub](https://github.com/godzilla-foundation/godzilla-community)
 - [PineTS](https://github.com/LuxAlgo/PineTS) - `TypeScript` `JavaScript` `Pine Script` - Open-source transpiler and runtime that executes Pine Script logic in Node.js and the browser with 1:1 syntax compatibility, for running indicators and strategies on your own infrastructure.
+- [pine2pyne](https://github.com/nsjokt/pine2pyne) - `Python` `Pine Script` - Converts Pine Script v4, v5 and v6 files to Python that runs in PyneCore, offline and without an account, for backtesting TradingView strategies on your own price data.
 
 ## Reproducing Works, Training & Books
 
