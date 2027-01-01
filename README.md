@@ -589,6 +589,8 @@ for use cases, tradeoffs, and validation questions.
 - [ninjatrader-to-parquet](https://github.com/tbraman-dev/ninjatrader-to-parquet) - `Python` - NinjaTrader 8 .ncd tick and minute history files to Parquet without NinjaTrader running; row-exact against NinjaTrader's own export, incremental re-runs.
 
 
+- [MarketBar Guard](https://github.com/creedsfr/marketbar-guard) - `Python` - Dependency-free OHLCV CSV validation with timezone-aware duplicate checks, optional availability evidence, expected-grid coverage, and JSON diagnostics.
+
 ## Prediction Markets
 
 - [pmxt](https://github.com/pmxt-dev/pmxt) - `Python` `JavaScript` - The CCXT for prediction markets. A unified API for trading on Polymarket, Kalshi, and more.
