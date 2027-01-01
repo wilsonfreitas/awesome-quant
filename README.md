@@ -588,6 +588,7 @@ for use cases, tradeoffs, and validation questions.
 - [smv-eeff](https://github.com/AtlasLedger/smv-eeff) - `Python` `Parquet` `Data` - Normalized financial statements of 682 Peruvian companies supervised by the SMV, 2000-2026, with comparable concepts and standard ratios, validated against the regulator's own index.
 - [ninjatrader-to-parquet](https://github.com/tbraman-dev/ninjatrader-to-parquet) - `Python` - NinjaTrader 8 .ncd tick and minute history files to Parquet without NinjaTrader running; row-exact against NinjaTrader's own export, incremental re-runs.
 
+- [edgar-xbrl](https://github.com/vovanmix-oss/edgar-xbrl) - `TypeScript` - SEC EDGAR CompanyFacts XBRL parser normalizing 10-K/10-Q/20-F financials with point-in-time restatement tracking.
 
 ## Prediction Markets
 
@@ -615,6 +616,7 @@ for use cases, tradeoffs, and validation questions.
 - [sifma-holidays](https://github.com/moshejs/sifma-holidays) - `TypeScript` - US bond-market (SIFMA) holidays, early closes, and T+1 settlement-date math; zero dependencies.
 - [us-equity-market-calendar](https://github.com/moshejs/us-equity-market-calendar) - `TypeScript` - NYSE/NASDAQ trading calendar: holidays, 1pm early closes, trading-day navigation, and DST-aware is-market-open; zero dependencies.
 - [fx-value-date](https://github.com/moshejs/fx-value-date) - `TypeScript` - FX spot/forward value-date calculation across two currency holiday calendars, with the USD-lag and end-of-month rules; zero dependencies.
+- [trading-sessions](https://github.com/vovanmix-oss/trading-sessions) - `TypeScript` - Exchange trading sessions, holidays, half-days, and settlement-date math across global markets with zero dependencies.
 
 ## Visualization
 
