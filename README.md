@@ -826,7 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
-- [TikTape](https://tiktape.xyz) - `REST` `Python` `MCP` - Hyperliquid historical OHLCV candles for perp, spot and HIP-3 markets, hourly perp funding rates, open interest and liquidations over REST and a remote MCP server, paid plans with a 14-day free trial, 60 requests per minute. [GitHub](https://github.com/tiktape/ccxt-tiktape)
+- [TikTape](https://tiktape.xyz) - `REST` `Python` `MCP` - Hyperliquid historical OHLCV candles for perp, spot and HIP-3 markets, hourly perp funding rates, open interest, liquidations and wallet history over REST and a remote MCP server, paid plans with a 14-day free trial, 60 requests per minute. [GitHub](https://github.com/tiktape/ccxt-tiktape)
 
 ## Historical & Archived Projects
 
