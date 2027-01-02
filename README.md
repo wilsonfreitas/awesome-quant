@@ -826,6 +826,7 @@ for use cases, tradeoffs, and validation questions.
 
 - [FXMacroData](https://fxmacrodata.com/) - `Python` - Macroeconomic release data with permanent free access to USD announcements covering the latest 90 days at 100 requests per day without an API key or payment information. [GitHub](https://github.com/fxmacrodata/fxmacrodata)
 - [London Strategic Edge](https://londonstrategicedge.com/data/) - `Python` - Free market and economic data with up to 10 databank downloads per hour of one million rows each, subject to a shared monthly bandwidth allowance, without a credit card. [GitHub](https://github.com/londonstrategicedge/lse-data)
+- [ForexNewsRadar](https://forexnewsradar.com) - `REST` `MCP` `Python` `TypeScript` - Post-news FX and precious-metals macro-drift verdicts and pre-trade VETO gates across 18 pairs, with permanent free keyless real-time EUR/USD access (120-180 req/min REST, 30 req/min MCP), 19 deterministic macro replay scenarios, and delayed public pair archives without signup or payment information. [GitHub](https://github.com/ForexNewsRadar/forexnewsradar-mcp)
 
 ## Historical & Archived Projects
 
